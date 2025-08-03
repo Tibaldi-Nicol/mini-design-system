@@ -1,0 +1,9 @@
+
+/* Stile base per l'input */
+.input {
+  padding: 8px 12px; /* Spaziatura interna */
+  border: 1px solid #ccc; /* Bordo grigio chiaro */
+  border-radius: 4px; /* Angoli arrotondati */
+  font-size: 16px; /* Dimensione testo */
+  outline: none; /* Nessun bordo blu al focus */
+}

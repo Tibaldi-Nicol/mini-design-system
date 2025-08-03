@@ -1,0 +1,19 @@
+/* Stile per il bottone primario */
+.primary {
+  background-color: #007bff; /* Colore principale */
+  color: white; /* Testo bianco */
+  padding: 8px 16px; /* Spaziatura */
+  border-radius: 6px; /* Angoli arrotondati */
+  border: none; /* Nessun bordo */
+  cursor: pointer; /* Puntatore a mano */
+}
+
+/* Stile per il bottone secondario */
+.secondary {
+  background-color: #6c757d; /* Colore secondario */
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}

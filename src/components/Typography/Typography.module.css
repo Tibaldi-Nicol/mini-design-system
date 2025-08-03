@@ -1,0 +1,22 @@
+/* Stili per la tipografia del design system */
+
+.title {
+  font-family: 'Inter', Arial, sans-serif; /* Font principale */
+  font-size: 2rem; /* Titolo grande */
+  font-weight: 700;
+  color: #222; /* Colore scuro */
+}
+
+.subtitle {
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: #444;
+}
+
+.body {
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  color: #222;
+}
